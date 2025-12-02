@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="Authorization to access projects" skipped="0" tests="1" time="5.57" timestamp="2025-12-01 07:06:04"><testcase name="Authorized access"><failure message="Expected condition failed: waiting for By.xpath: //*[@id=&quot;root&quot;]/div[2]/main/div/div[2]/div[1] to be present (tried for 5 second(s) with 100 milliseconds interval)&#10;Build info: version: '4.16.1', revision: '9b4c83354e'&#10;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'&#10;Driver info: driver.version: unknown" type="net.thucydides.core.webdriver.exceptions.ElementShouldBePresentException">Expected condition failed: waiting for By.xpath: //*[@id="root"]/div[2]/main/div/div[2]/div[1] to be present (tried for 5 second(s) with 100 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: driver.version: unknown</failure><system-err>Expected condition failed: waiting for By.xpath: //*[@id="root"]/div[2]/main/div/div[2]/div[1] to be present (tried for 5 second(s) with 100 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: driver.version: unknown&#13;
+co.udea.edu.innosistemas.f3.pruebasInnosistemas.interactions.ViewProject.performAs(ViewProject.java:16)&#13;
+co.udea.edu.innosistemas.f3.pruebasInnosistemas.stepdefinitions.AccessFeedBackStepDefinition.iAmTryingToAccessAnAuthorizedProject(AccessFeedBackStepDefinition.java:44)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)&#13;
+worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)&#13;
+</system-err></testcase></testsuite>

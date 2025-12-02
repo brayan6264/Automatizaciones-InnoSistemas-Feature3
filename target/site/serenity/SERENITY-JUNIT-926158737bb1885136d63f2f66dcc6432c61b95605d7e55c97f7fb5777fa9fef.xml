@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Login with institutional credentials" skipped="0" tests="3" time="23.89" timestamp="2025-12-01 07:07:46"><testcase name="Successful Authentication"/><testcase name="Manual logout"/><testcase name="Incorrect credentials"/></testsuite>
